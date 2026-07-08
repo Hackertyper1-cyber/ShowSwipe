@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShowSwipe | Discover Your Next Binge</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- ===========================
+         Loading Screen
+    ============================ -->
+    <section id="loading-screen">
+        <div class="loader"></div>
+        <h2>Loading Shows...</h2>
+    </section>
+
+    <!-- ===========================
+         Swipe Screen
+    ============================ -->
+    <main id="swipe-screen" class="screen active">
+
+        <header class="top-bar">
+            <h1>🎬 ShowSwipe</h1>
+            <button id="myListBtn">
+                <i class="fa-solid fa-bookmark"></i>
+                My List
+            </button>
+        </header>
+
+        <section class="card-container">
+
+            <div id="show-card" class="show-card">
+
+                <img
+                    id="show-image"
+                    src=""
+                    alt="Show Poster"
+                >
+
+                <div class="card-content">
+
+                    <h2 id="show-title">
+                        Loading...
+                    </h2>
+
+                    <div
+                        id="show-genres"
+                        class="genres">
+                    </div>
+
+                    <p id="show-summary">
+                        Fetching show...
+                    </p>
+
+                    <button
+                        id="detailsBtn"
+                        class="details-btn">
+                        View Details
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="swipe-buttons">
+
+            <button
+                id="skipBtn"
+                class="action-btn skip">
+                <i class="fa-solid fa-xmark"></i>
+                Skip
+            </button>
+
+            <button
+                id="likeBtn"
+                class="action-btn like">
+                <i class="fa-solid fa-heart"></i>
+                Like
+            </button>
+
+        </section>
+
+        <footer class="swipe-counter">
+            <span>
+                Swipes:
+            </span>
+            <span id="swipeCount">
+                0 / 10
+            </span>
+        </footer>
+
+    </main>
+
+    <!-- ===========================
+         Recommendations Screen
+    ============================ -->
+
+    <section
+        id="recommendations-screen"
+        class="screen">
+
+        <header class="page-header">
+
+            <button
+                id="backToSwipe"
+                class="back-btn">
+                <i class="fa-solid fa-arrow-left"></i>
+            </button>
+
+            <h2>Your Picks</h2>
+
+        </header>
+
+        <div class="liked-info">
+
+            <h3>
+                Because you liked:
+            </h3>
+
+            <p id="likedGenres">
+
+                Drama • Comedy
+
+            </p>
+
+        </div>
+
+        <section
+            id="recommendationGrid"
+            class="recommendation-grid">
+
+            <!-- Recommendation cards inserted here -->
+
+        </section>
+
+    </section>
+
+    <!-- ===========================
+         Details Screen
+    ============================ -->
+
+    <section
+        id="details-screen"
+        class="screen">
+
+        <button
+            id="detailsBackBtn"
+            class="back-btn">
+            <i class="fa-solid fa-arrow-left"></i>
+        </button>
+
+        <div class="details-container">
+
+            <img
+                id="details-image"
+                src=""
+                alt="Poster">
+
+            <div class="details-content">
+
+                <h1 id="details-title">
+                    Show Title
+                </h1>
+
+                <div
+                    id="details-genres"
+                    class="genres">
+                </div>
+
+                <div class="detail-row">
+
+                    <strong>Status:</strong>
+
+                    <span id="details-status">
+                        Running
+                    </span>
+
+                </div>
+
+                <div class="detail-row">
+
+                    <strong>Rating:</strong>
+
+                    <span id="details-rating">
+                        N/A
+                    </span>
+
+                </div>
+
+                <div class="detail-row">
+
+                    <strong>Network:</strong>
+
+                    <span id="details-network">
+                        Unknown
+                    </span>
+
+                </div>
+
+                <h3>
+                    Summary
+                </h3>
+
+                <p id="details-summary">
+
+                    Full summary goes here...
+
+                </p>
+
+                <button
+                    id="saveShowBtn"
+                    class="save-btn">
+
+                    <i class="fa-solid fa-bookmark"></i>
+
+                    Add to My List
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===========================
+         My List Modal
+    ============================ -->
+
+    <div
+        id="myListModal"
+        class="modal">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h2>
+                    My List
+                </h2>
+
+                <button
+                    id="closeModal">
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </button>
+
+            </div>
+
+            <div
+                id="savedShows"
+                class="saved-grid">
+
+                <!-- Saved shows appear here -->
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ===========================
+         Scripts
+    ============================ -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
